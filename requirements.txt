@@ -1,0 +1,7 @@
+streamlit
+pandas
+torch
+transformers
+sklearn
+openpyxl
+sqlite3
