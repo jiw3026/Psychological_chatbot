@@ -9,7 +9,7 @@ user text ──► emotion classifier (fine-tuned Transformer) ──► emotio
 
 ## Data
 
-The labeled sentences come from the **Wellness Conversation Script dataset (웰니스 대화 스크립트 데이터셋)** on [AI Hub](https://aihub.or.kr), a public Korean counseling-dialogue corpus. All rights and terms of use belong to AI Hub and the dataset's providers; download the original from AI Hub.
+**Source:** [AI Hub — 웰니스 대화 스크립트 데이터셋 (Wellness Conversation Script dataset)](https://aihub.or.kr), a public Korean mental-health counseling dialogue corpus. All rights and terms of use belong to AI Hub and the dataset's providers.
 
 How I used it:
 - Kept the user-side counseling sentences with their category labels (`상담, 대분류, 중분류`).
